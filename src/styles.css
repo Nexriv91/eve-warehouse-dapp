@@ -1,0 +1,162 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #10141f;
+  color: #f4f7fb;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.app-shell {
+  width: min(1200px, 100%);
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.app-header p {
+  margin: 6px 0 0;
+  color: #9da8bd;
+}
+
+.section {
+  margin-bottom: 36px;
+}
+
+.section h2 {
+  margin-bottom: 16px;
+}
+
+.inventory-grid,
+.recipe-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.inventory-card,
+.recipe-card {
+  background: #171d2b;
+  border: 1px solid #293247;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+}
+
+.inventory-card {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.inventory-card h3,
+.recipe-card h3 {
+  margin: 0;
+}
+
+.inventory-card p,
+.recipe-card p {
+  margin: 4px 0 0;
+  color: #9da8bd;
+}
+
+.inventory-card strong {
+  display: block;
+  margin-top: 8px;
+  font-size: 1.25rem;
+}
+
+.item-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  object-fit: cover;
+  background: #232b3d;
+  flex: 0 0 auto;
+}
+
+.item-icon-placeholder {
+  display: grid;
+  place-items: center;
+  color: #9da8bd;
+  font-weight: 700;
+}
+
+.recipe-card-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.recipe-status {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.status-buildable {
+  background: rgba(75, 181, 117, 0.16);
+  color: #7ee2a2;
+}
+
+.status-missing {
+  background: rgba(245, 158, 11, 0.16);
+  color: #fbbf24;
+}
+
+.recipe-inputs {
+  display: grid;
+  gap: 10px;
+}
+
+.recipe-input {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px;
+  border-radius: 12px;
+  background: #111827;
+}
+
+.recipe-input span {
+  display: block;
+  font-weight: 700;
+}
+
+.recipe-input small {
+  display: block;
+  margin-top: 3px;
+  color: #9da8bd;
+}
+
+.recipe-input strong {
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+.has-enough strong {
+  color: #7ee2a2;
+}
+
+.needs-more strong {
+  color: #fbbf24;
+}
